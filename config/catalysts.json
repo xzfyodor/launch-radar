@@ -1,10 +1,7 @@
 {
-  "researched": "2026-11-28",
+  "researched": "2026-12-02",
   "note": "Upcoming events that tend to spark memecoin themes. Researched from news on the date above; dates can move. strength: 1 = niche, 2 = big online moment, 3 = mainstream / worldwide.",
   "events": [
-    { "id": "thanksgiving", "date": "2026-11-26", "title": "Thanksgiving and Black Friday (US)", "theme": "culture", "strength": 1,
-      "why": "Food and holiday memes appear every year, but US traders are offline, so volume is usually thin.",
-      "keywords": ["turkey", "thanksgiving", "blackfriday", "pie", "gobble"], "symbols": ["TURKEY", "GOBBLE"], "source": "" },
     { "id": "spotify-wrapped", "date": "2026-12-02", "title": "Spotify Wrapped 2026 (expected date)", "theme": "music", "strength": 2,
       "why": "Everyone posts their Wrapped on the same day, so the year's top artists trend everywhere. Still not confirmed by Spotify; the last five editions dropped on a Wednesday in early December.",
       "keywords": ["wrapped", "spotify"], "symbols": ["WRAPPED"],
@@ -31,15 +28,20 @@
     { "id": "ces-2027", "date": "2027-01-06", "title": "CES 2027 (Las Vegas)", "theme": "ai", "strength": 2,
       "why": "The biggest yearly tech show, packed with AI gadgets and robots. Viral robot and AI-device clips from the show floor often turn into tokens.",
       "keywords": ["ces", "robot", "humanoid", "optimus", "gadget"], "symbols": ["CES", "ROBOT", "OPTIMUS"],
-      "source": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio" }
+      "source": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio" },
+    { "id": "golden-globes-2027", "date": "2027-01-10", "title": "Golden Globes 2027 (Nikki Glaser hosts)", "theme": "movies", "strength": 1,
+      "why": "Hollywood's first big awards night of the year, live on CBS. Winners, speeches and red-carpet moments go viral, but award shows rarely make big tokens.",
+      "keywords": ["globes", "goldenglobes", "golden globes", "glaser"], "symbols": ["GLOBES"],
+      "source": "https://awardswatch.com/2027-golden-globes-reveal-key-dates-adds-ai-rules-expands-podcast-pool/" }
   ],
   "fading": [
     { "theme": "politics", "why": "The Trump memecoin hit record lows after the midterm results. Political tokens are losing attention.", "source": "https://finance.yahoo.com/markets/crypto/articles/trump-crypto-memecoin-slumps-record-035124834.html" },
     { "theme": "games", "why": "GTA 6 tokens like DacityCoin spiked around launch and then fell sharply; the GTA meta is cooling until The Game Awards.", "source": "https://www.coinspeaker.com/gta-6-meme-coins-dacitycoin-pump/" }
   ],
   "viral": [
-    { "title": "'I Got So Mad' TikTok trend", "keywords": ["somad", "so mad", "igotsomad"], "source": "https://knowyourmeme.com/memes/i-got-so-mad-trend-meme" },
-    { "title": "MrBeast 'Chill Out' / 'Crashout' AI edits", "keywords": ["mrbeast", "crashout", "beast"], "source": "https://knowyourmeme.com/memes/mrbeast-chill-out-crashout-edits" },
-    { "title": "Remember November 2026 polar bear", "keywords": ["polar", "polar bear", "remember november"], "source": "https://knowyourmeme.com/memes/remember-november-2026-is-coming" }
+    { "title": "'Jupiter Incident 2011!' streamer meme (KYM Meme of the Month, November)", "keywords": ["jupiter incident", "jupiterincident", "incident2011"], "source": "https://knowyourmeme.com/editorials/poll/see-the-winner-of-november-2026s-meme-of-the-month" },
+    { "title": "Angry Anakin Skywalker Gen Z memes", "keywords": ["anakin", "skywalker"], "source": "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-anakin-skywalker-w-chews-liberty-biberty-and-more" },
+    { "title": "Pterodactyl in Mexico", "keywords": ["pterodactyl", "ptero"], "source": "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more" },
+    { "title": "MrBeast 'Chill Out' / 'Crashout' AI edits", "keywords": ["mrbeast", "crashout", "beast"], "source": "https://knowyourmeme.com/memes/mrbeast-chill-out-crashout-edits" }
   ]
 }
