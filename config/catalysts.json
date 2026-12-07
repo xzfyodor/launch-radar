@@ -1,17 +1,13 @@
 {
-  "researched": "2026-12-02",
+  "researched": "2026-12-07",
   "note": "Upcoming events that tend to spark memecoin themes. Researched from news on the date above; dates can move. strength: 1 = niche, 2 = big online moment, 3 = mainstream / worldwide.",
   "events": [
-    { "id": "spotify-wrapped", "date": "2026-12-02", "title": "Spotify Wrapped 2026 (expected date)", "theme": "music", "strength": 2,
-      "why": "Everyone posts their Wrapped on the same day, so the year's top artists trend everywhere. Still not confirmed by Spotify; the last five editions dropped on a Wednesday in early December.",
-      "keywords": ["wrapped", "spotify"], "symbols": ["WRAPPED"],
-      "source": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/" },
     { "id": "fomc", "date": "2026-12-09", "title": "US Fed rate decision (hike expected)", "theme": "risk", "strength": 2,
       "why": "Markets price a 25 bps rate hike at over 90% after hot inflation data, and Bitcoin has already slid. Not a theme to launch into: memecoin risk appetite can stay weak for days around the decision.",
       "keywords": [], "symbols": [], "risk": true,
       "source": "https://news.bitcoin.com/market-updates/fed-rate-hike-odds-reach-near-certainty-as-bitcoin-price-falls-to-65k/" },
     { "id": "game-awards", "date": "2026-12-10", "title": "The Game Awards", "theme": "games", "strength": 2,
-      "why": "GTA 6 leads with eight nominations including Game of the Year, so a second wave of GTA hype three weeks after launch.",
+      "why": "GTA 6 leads with eight nominations and prediction markets give it about 95% to win Game of the Year, so expect a second wave of GTA hype three weeks after launch.",
       "keywords": ["goty", "game awards", "gta", "gta6", "lucia", "vice city"], "symbols": ["GOTY", "GTA", "GTA6"],
       "source": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced" },
     { "id": "avengers", "date": "2026-12-18", "title": "'Dunesday': Avengers: Doomsday and Dune: Part Three", "theme": "movies", "strength": 3,
@@ -32,7 +28,11 @@
     { "id": "golden-globes-2027", "date": "2027-01-10", "title": "Golden Globes 2027 (Nikki Glaser hosts)", "theme": "movies", "strength": 1,
       "why": "Hollywood's first big awards night of the year, live on CBS. Winners, speeches and red-carpet moments go viral, but award shows rarely make big tokens.",
       "keywords": ["globes", "goldenglobes", "golden globes", "glaser"], "symbols": ["GLOBES"],
-      "source": "https://awardswatch.com/2027-golden-globes-reveal-key-dates-adds-ai-rules-expands-podcast-pool/" }
+      "source": "https://awardswatch.com/2027-golden-globes-reveal-key-dates-adds-ai-rules-expands-podcast-pool/" },
+    { "id": "stranger-than-heaven", "date": "2027-01-15", "title": "Stranger Than Heaven launches (Yakuza studio, features Tupac)", "theme": "games", "strength": 1,
+      "why": "The first big game of 2027, from the Yakuza studio, with Tupac and Snoop Dogg in the cast. Celebrity cameos give easy token names, but it is much smaller than GTA.",
+      "keywords": ["strangerthanheaven", "stranger than heaven", "tupac", "makoto", "daito"], "symbols": ["TUPAC", "STH"],
+      "source": "https://www.gematsu.com/2026/06/stranger-than-heaven-launches-january-15-2027" }
   ],
   "fading": [
     { "theme": "politics", "why": "The Trump memecoin hit record lows after the midterm results. Political tokens are losing attention.", "source": "https://finance.yahoo.com/markets/crypto/articles/trump-crypto-memecoin-slumps-record-035124834.html" },
@@ -41,7 +41,7 @@
   "viral": [
     { "title": "'Jupiter Incident 2011!' streamer meme (KYM Meme of the Month, November)", "keywords": ["jupiter incident", "jupiterincident", "incident2011"], "source": "https://knowyourmeme.com/editorials/poll/see-the-winner-of-november-2026s-meme-of-the-month" },
     { "title": "Angry Anakin Skywalker Gen Z memes", "keywords": ["anakin", "skywalker"], "source": "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-anakin-skywalker-w-chews-liberty-biberty-and-more" },
-    { "title": "Pterodactyl in Mexico", "keywords": ["pterodactyl", "ptero"], "source": "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more" },
+    { "title": "'Jason holding two apples' (#2apples) GTA 6 meme", "keywords": ["2apples", "two apples", "twoapples", "jason duval"], "source": "https://trending.knowyourmeme.com/editorials/guides/whats-up-with-the-jason-holding-two-apples-memes-the-viral-grand-theft-auto-6-apple-meme-explained" },
     { "title": "MrBeast 'Chill Out' / 'Crashout' AI edits", "keywords": ["mrbeast", "crashout", "beast"], "source": "https://knowyourmeme.com/memes/mrbeast-chill-out-crashout-edits" }
   ]
 }
